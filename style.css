@@ -1,0 +1,89 @@
+:root {
+  --bg: #0b0b0c;
+  --card: #161618;
+  --line: #2a2a2e;
+  --text: #f2f2f3;
+  --muted: #9a9aa2;
+  --accent: #ff9500;
+}
+
+* { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font: 17px/1.6 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Arial, sans-serif;
+}
+
+main {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 48px 22px 80px;
+}
+
+header.top {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 36px;
+}
+
+header.top a { color: var(--text); text-decoration: none; font-weight: 700; font-size: 18px; }
+
+.dot {
+  width: 30px; height: 30px; border-radius: 8px;
+  background: var(--card); border: 1px solid var(--line);
+  display: grid; place-items: center; font-size: 16px;
+}
+
+h1 { font-size: 34px; line-height: 1.15; margin: 0 0 8px; letter-spacing: -0.02em; }
+h2 { font-size: 21px; margin: 40px 0 10px; letter-spacing: -0.01em; }
+h3 { font-size: 17px; margin: 24px 0 6px; }
+
+p, li { color: #d6d6da; }
+.muted { color: var(--muted); font-size: 15px; }
+
+a { color: var(--accent); }
+
+ul, ol { padding-left: 22px; }
+li { margin: 6px 0; }
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 20px 22px;
+  margin: 20px 0;
+}
+
+.card p:first-child { margin-top: 0; }
+.card p:last-child { margin-bottom: 0; }
+
+.button {
+  display: inline-block;
+  background: var(--text);
+  color: var(--bg);
+  text-decoration: none;
+  font-weight: 600;
+  padding: 12px 20px;
+  border-radius: 12px;
+  margin-top: 6px;
+}
+
+details {
+  border-top: 1px solid var(--line);
+  padding: 14px 0;
+}
+details:last-of-type { border-bottom: 1px solid var(--line); }
+summary { cursor: pointer; font-weight: 600; color: var(--text); }
+details > *:not(summary) { margin-top: 10px; }
+
+hr { border: 0; border-top: 1px solid var(--line); margin: 56px 0 8px; }
+
+nav.links { display: flex; gap: 18px; flex-wrap: wrap; margin-top: 8px; }
+
+footer { margin-top: 56px; color: var(--muted); font-size: 14px; }
+footer a { color: var(--muted); }
